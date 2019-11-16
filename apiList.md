@@ -14,6 +14,6 @@
    "getBlockTx",
    "getDateBlock"
  ]
-...
+//...
 }
 ```
