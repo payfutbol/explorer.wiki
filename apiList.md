@@ -1,7 +1,7 @@
 ### API list sample
 ```json
 {
- "btc": {
+ "btc": [
    "getBlock",
    "getTx",
    "getBlockByHash",
@@ -13,7 +13,7 @@
    "getTransaction",
    "getBlockTx",
    "getDateBlock"
- }
+ ]
 ...
 }
 ```
